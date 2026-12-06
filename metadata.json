@@ -1,0 +1,6 @@
+{
+  "name": "VoxGemini Studio",
+  "description": "Personal AI Voice Studio for Bengali and English YouTube voiceovers with Gemini native TTS, multi-chunk WAV stitching, Speech-to-Voice, Style Matching, and an audio-reactive 3D broadcast stage.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
